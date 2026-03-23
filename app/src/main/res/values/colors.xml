@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="card_bg">#2A2A2A</color>
+
+    <color name="accent">#42A5F5</color>
+    <color name="accent_secondary">#66BB6A</color>
+    <color name="accent_dark">#1565C0</color>
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+
+    <color name="status_connected">#4CAF50</color>
+    <color name="status_connecting">#FFC107</color>
+    <color name="status_disconnected">#9E9E9E</color>
+    <color name="status_error">#F44336</color>
+
+    <color name="divider">#333333</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="nav_item_selected">#42A5F5</color>
+    <color name="nav_item_unselected">#757575</color>
+</resources>
